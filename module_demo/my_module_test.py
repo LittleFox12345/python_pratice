@@ -1,2 +1,5 @@
-def greet(name):
-    print(f"hello, {name}!")
+import my_module
+
+my_module.greet("John")
+
+_
